@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>飞行小鸟 - Flappy Bird Style</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div id="game-container" class="game-container"></div>
+    <div id="game-ui" class="game-ui">
+        <div id="score">分数: 0</div>
+        <div id="scene-info">场景: 天空</div>
+        <div id="jump-counter">跳跃: 0/40</div>
+    </div>
+    <div id="game-over" class="game-over hidden">
+        <h1>游戏结束!</h1>
+        <p id="final-score">最终分数: 0</p>
+        <button id="restart-btn">重新开始</button>
+    </div>
+    <div id="start-screen" class="start-screen">
+        <h1>飞行小鸟</h1>
+        <p>按任意英文字母开始游戏</p>
+        <p>空格键或点击屏幕也可以跳跃</p>
+    </div>
+    <script src="lib/phaser.min.js"></script>
+    <script src="js/page.js"></script>
+    <script src="js/game.js"></script>
+</body>
+</html>
